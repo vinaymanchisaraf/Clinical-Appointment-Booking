@@ -1,0 +1,11 @@
+# Environment variables
+server/.env
+
+# Python
+server/venv
+
+# Node
+client/node_modules
+
+# Vite
+client/dist

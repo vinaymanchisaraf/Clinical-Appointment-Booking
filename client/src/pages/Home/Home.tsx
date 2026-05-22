@@ -22,7 +22,7 @@ const Home = () => {
       try {
 
         const response = await axios.post(
-          'http://localhost:8000/voice/chat',
+          'https://clinical-appointment-booking.onrender.com/voice/chat',
           {
             text: transcript
           }
